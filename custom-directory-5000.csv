@@ -1,6 +1,4 @@
 ﻿PhoneNumber,Name,Department,Email,Location
-0023,Susmitha csv,HR,contact05118@example.com,Kochi
-8006,Bifin Csv,HR,contact05118@example.com,Kochi
 +919876500001,Employee 0001,Sales,employee0001@example.com,Kochi
 +919876500002,Employee 0002,Support,employee0002@example.com,Ernakulam
 +919876500003,Employee 0003,IT,employee0003@example.com,Thrissur
